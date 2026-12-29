@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Nothing on this page loads from anywhere else: no fonts, no scripts, no pictures, no trackers. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Room Temperature: Privacy Policy</title>
+<!--
+  The text below is the body of steam/legal/PRIVACY_POLICY_TEMPLATE.md (29 December 2026), without its template box,
+  filled in. Change the two together. docs/release/privacy/README.md says how.
+-->
+<style>
+  :root { color-scheme: light dark; --ink: #2b1b14; --paper: #fbf7f0; --line: #d9cdb8; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #efe6da; --paper: #1d1714; --line: #4a3d33; } }
+  html { background: var(--paper); color: var(--ink); }
+  body { max-width: 44rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+         font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 1rem; }
+  h2 { font-size: 1.25rem; margin: 2.25rem 0 0.5rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+  ul { padding-left: 1.4rem; }
+  li { margin: 0.35rem 0; }
+  code { font: 0.95em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+  strong { font-weight: 650; }
+  @media print { body { padding: 0; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Room Temperature: Privacy Policy</h1>
+<p><strong>Last updated:</strong> 29 December 2026</p>
+<p>This policy explains what personal information Yadone ("we", "us") handles in connection with the game Room Temperature, its demo and its Friends Pass ("the game"), on every computer store and in a web browser.</p>
+<p><strong>The short version:</strong></p>
+<ul>
+  <li>We have no servers that the game talks to, and the game sends us nothing.</li>
+  <li>The game keeps its files on your device. They hold your progress and settings, not your name or your account.</li>
+  <li>In online co-op the two games talk to each other, and your partner's computer can see your internet address.</li>
+  <li>The store you got the game from handles your account, your payment and its own features, under its own privacy policy.</li>
+  <li>The game has no ads, no analytics and no tracking.</li>
+</ul>
+<h2 id="1-what-the-game-keeps-on-your-device">1. What the game keeps on your device</h2>
+<p>The game writes these files in its own folder on your device:</p>
+<ul>
+  <li><strong>A save file:</strong> the levels and rooms you have solved, your best times, gems, hints, the scenes and prompts you have seen, what your characters wear, and how you last played (alone, two on one computer, hosting or joining online). If you joined an online game by typing an address, the save keeps that address, so the game can offer to join it again.</li>
+  <li><strong>A settings file:</strong> volume, screen, controls, field of view, sensitivity and accessibility options.</li>
+  <li><strong>A log file:</strong> a record of the game's last few runs, to help fix problems. In online co-op it notes where your partner connected from: an internet address, or a Steam name.</li>
+  <li><strong>Smaller files:</strong> time-attack ghosts (a recording of your best runs, to race against), pictures you take with the screenshot key, and a note that stops two copies of the game from writing the same save at once. In the Epic version, Epic Online Services also keeps a cache folder of its own there, which Epic's software manages (section 4).</li>
+</ul>
+<p>None of the game's own files holds your name, your email or your store account. The game does not read your other files, and it does not use your camera or microphone. Nothing in these files is sent to us.</p>
+<p>The folder is:</p>
+<ul>
+  <li>Windows: <code>%APPDATA%\RoomTemperature</code></li>
+  <li>macOS: <code>~/Library/Application Support/RoomTemperature</code></li>
+  <li>Linux: <code>~/.local/share/RoomTemperature</code></li>
+</ul>
+<p>In a web browser, the save and the settings are kept in your browser's own storage, for the site the game runs on. They stay in your browser. In private browsing, or if your browser blocks storage for the game's frame, the game cannot keep a save. The browser version fetches its music from the same place as the game, a piece at a time, as it is needed.</p>
+<h2 id="2-online-co-op">2. Online co-op</h2>
+<p>Two players can play together on two computers. Each game runs the same puzzle, and sends the other only what it needs to stay in step:</p>
+<ul>
+  <li>the game's version, so that both copies match;</li>
+  <li>which room to play, and the part of the host's progress needed to build it the same way on both computers (for example the gems the host has found, and in the hub which levels the host has solved);</li>
+  <li>the buttons each player presses, and the actions that change the room (retry, rewind, the next room);</li>
+  <li>checks that both games show the same room;</li>
+  <li>what each character wears, emotes, pings, and which story scenes each player has already seen;</li>
+  <li>which character each player wants to play, and whether a player has paused or is reading a menu.</li>
+</ul>
+<p>The game sends no names, no chat, no voice and no typed text. It does not send your whole save, your settings or anything about your device.</p>
+<p>How the two games connect decides who else sees what:</p>
+<ul>
+  <li><strong>By address.</strong> One player hosts, and the other types the host's address. The two computers then talk directly, and each can see the other's internet address, as with any direct connection. The host's game shows its own network address on screen, so the host can tell a partner where to join. Nobody else is involved.</li>
+  <li><strong>Through Steam.</strong> In the Steam version you can invite a friend, or join from your friends list. Steam carries the messages between the two games on Valve's network, under Valve's privacy policy. The game itself does not read your partner's internet address. Your Steam friends can see that you are hosting, and can join, as Steam shows it.</li>
+  <li><strong>Steam Remote Play Together.</strong> Steam streams one player's game to a friend and carries the friend's controls back. Steam does this under Valve's privacy policy.</li>
+  <li><strong>With a room code, through a relay.</strong> The game has this way built in, but it is not offered today, because we do not run a relay.</li>
+</ul>
+<p>Play online only with people you choose. Anyone you connect to directly can see your internet address.</p>
+<h2 id="3-purchases">3. Purchases</h2>
+<p>Some stores sell optional cosmetic packs: new looks for the characters. You buy them from the store. The store handles payment, billing and refunds. We never see your card or payment details.</p>
+<p>The game learns only whether you own each pack:</p>
+<ul>
+  <li>On Steam, it asks Steam whether the pack is installed.</li>
+  <li>On the Epic Games Store, it asks Epic Online Services which packs your Epic account owns, and you buy a pack through Epic's own checkout (section 4).</li>
+  <li>On GOG and itch.io, the store installs or gives you a small file for each pack you own, and the game looks for that file.</li>
+</ul>
+<p>The game does not record what you own. Your save does record what your characters are wearing. In online co-op, your partner sees what your character wears.</p>
+<h2 id="4-where-you-got-the-game">4. Where you got the game</h2>
+<p>The store you got the game from runs its own services around it, under its own privacy policy, not this one. We do not receive your store account details, your friends list or your payment details from any of them.</p>
+<ul>
+  <li><strong>Steam (run by Valve).</strong> Steam handles your account, payment, downloads and refunds. In the Steam version the game also uses these Steam features: Steam Cloud (if you switch it on, it copies your save file between your computers), achievements (not in the demo), rich presence (it shows your friends where you are in the game), invites and friends-only lobbies for online co-op, Remote Play Together, and the packs as downloadable content. Steam shows your achievements and play time according to your Steam profile's privacy settings.</li>
+  <li><strong>Epic Games Store (run by Epic Games).</strong> Epic handles your account, payment, downloads and refunds, and its launcher starts the game. When the launcher starts it, the Epic version signs in to Epic Online Services (EOS, run by Epic Games) with your Epic account, asking only for your basic profile. Through EOS the game gets an ID for you in this game, learns which packs your account owns, opens Epic's checkout when you buy one, and sends Epic the achievements you earn. Like any online service, EOS sees your internet address. Epic handles all of this under its own privacy policy. The game itself does not show your Epic name, and it does not save these IDs or write them in its log. Started another way, or offline, the game plays on without EOS. If you switch on cloud saves in the launcher, it copies the game's save folder to Epic's cloud.</li>
+  <li><strong>GOG.</strong> GOG handles your account, payment and downloads. The GOG version is DRM-free and uses no GOG service. If you use GOG Galaxy, it may copy the game's save folder to GOG's cloud.</li>
+  <li><strong>itch.io.</strong> itch.io handles your account, payment and downloads, and hosts the version you play in a browser. The game uses no itch.io service. In the browser, itch.io's own page around the game is under itch.io's privacy policy. The game's own page adds no third-party scripts or trackers.</li>
+</ul>
+<p>When the game opens a store's page (for example "Wishlist the full game" in the demo), it opens in your web browser or in Steam's overlay, and that store's privacy policy applies there.</p>
+<h2 id="5-planned-online-play-across-stores">5. Planned: online play across stores</h2>
+<p>We plan to use Epic Online Services in every computer version, so that copies from different stores can play online together, with a short join code for each online game. This is not in any version yet. If it comes, Epic would handle the following under its own privacy policy, and we will update this page before that version is released:</p>
+<ul>
+  <li><strong>An ID for each player.</strong> EOS would give each player an ID for this game. In the Steam and Epic versions it is linked to your Steam or Epic account. In the GOG and itch.io versions it is linked to an anonymous ID for your device. The game would not ask you for anything to make it.</li>
+  <li><strong>Your internet address.</strong> EOS would connect the two games, directly or through Epic's relays, so it would see each player's internet address.</li>
+  <li><strong>The lobby.</strong> While a game is open, EOS would keep its lobby and its join code.</li>
+</ul>
+<h2 id="6-playtest-copies">6. Playtest copies</h2>
+<p>Before release, we send test copies to people we invite. They differ in two ways:</p>
+<ul>
+  <li><strong>The unlock code.</strong> One kind of test copy shows a code for your computer. The code is made from your computer's hardware ID by a one-way sum, so the ID cannot be worked back from it. You send us the code yourself, and we send back an unlock code. We keep your code until the playtest ends, and at most 12 months, and then delete it.</li>
+  <li><strong>The playtest log.</strong> A test copy keeps a log on your computer: which rooms you played, how long each took, the hints you read, and the notes and pictures you jot. It also notes the game's version and your computer's system and graphics chip. It is not sent anywhere. If you choose to send it to us, we use it only to improve the game, and we keep it for at most 24 months.</li>
+</ul>
+<h2 id="7-if-you-contact-us">7. If you contact us</h2>
+<p>If you email us, post in the game's community pages, or sign up for a playtest, we receive what you choose to send: usually your email address or store name, and your message. We use it only to answer you, fix the game, or run the playtest. We keep it for 24 months after our last exchange and then delete it, unless the law requires longer. Email to us is held by our email provider, Microsoft (Outlook.com). The game has a Discord server: what you post there is kept by Discord under its own privacy policy, and the server's members can read it.</p>
+<p>For players in the European Union and the United Kingdom: our legal basis for handling this information is our legitimate interest in answering people who contact us, running playtests and improving the game.</p>
+<h2 id="8-what-we-receive-from-the-stores">8. What we receive from the stores</h2>
+<p>As the game's seller, each store gives us reports, such as sales and wishlist totals by country, refunds, and play statistics in total. We also see the public reviews and posts people write. itch.io is different: with each purchase there, its seller dashboard shows us the buyer's email address, name, internet address and country. We use these only for our records and bookkeeping. We never add anyone to a mailing list, and we never share or sell these details. itch.io keeps them under its own privacy policy. Steam, the Epic Games Store and GOG do not give us a list of who bought the game.</p>
+<h2 id="9-no-ads-no-analytics-no-tracking">9. No ads, no analytics, no tracking</h2>
+<p>The game shows no advertising. It has no analytics, no tracking and no crash reporting. If the game crashes, your computer's own system may keep a crash report. It stays on your computer unless you choose to send it to us.</p>
+<h2 id="10-sharing">10. Sharing</h2>
+<p>We do not sell personal information, and we do not share it with advertisers. We would disclose information only if the law required it.</p>
+<h2 id="11-children">11. Children</h2>
+<p>The game is for a general audience. It does not ask anyone for personal information, including children. Online co-op has no chat and sends no names, but a partner you connect to directly can see your internet address. Each store has its own age rules for accounts, purchases and online features.</p>
+<h2 id="12-your-rights">12. Your rights</h2>
+<p>Depending on where you live, you may have the right to ask what personal information we hold about you, to have it corrected or deleted, and to complain to your data protection authority. Because the game sends us nothing, in practice this covers only messages, playtest codes and playtest logs you have sent us, and the purchase details itch.io shows us. To make a request, write to roomtemperaturegames@hotmail.com.</p>
+<p>To delete the game's files, uninstall the game and delete its folder (section 1). In a browser, clear the site's data in your browser's settings. To delete cloud copies of your save, use your store's own settings. A store answers for what it holds about you: ask that store.</p>
+<h2 id="13-the-roblox-version">13. The Roblox version</h2>
+<p>A version of the game made for Roblox is a separate experience on Roblox, under Roblox's own terms and privacy policy. This policy does not cover it.</p>
+<h2 id="14-changes">14. Changes</h2>
+<p>If the game or this policy changes, we will update this page and the date at the top. If a change means the game starts handling personal information in a new way, we will say so here before that version is released.</p>
+<h2 id="15-who-we-are">15. Who we are</h2>
+<p>Yadone<br>
+roomtemperaturegames@hotmail.com</p>
+</main>
+</body>
+</html>
